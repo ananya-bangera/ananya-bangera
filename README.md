@@ -97,7 +97,7 @@ A decentralized certificate verification platform with QR-based instant verifica
 - 🌐 Portfolio: https://ananya-portfolio-web.vercel.app/
 - 💼 LinkedIn: https://www.linkedin.com/in/ananya-bangera/
 - 💻 GitHub: https://github.com/ananya-bangera
-- 📧 Email: ananyabangera@gmail.com
+- 📧 Email: ananyagbangera@gmail.com
 
 ---
 
